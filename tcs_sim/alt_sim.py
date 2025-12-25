@@ -14,7 +14,7 @@ from utils import log
 MAX_VEL = 2.0       # deg/s
 MAX_ACCEL = 0.3     # deg/s^2
 DT = 0.1            # 10Hz Physics Loop
-TOLERANCE = 0.05    # Degrees for "Target Reached"
+TOLERANCE = 0.08    # Degrees for "Target Reached"
 
 class ALTSubsystem(SubsystemBase):
     """
